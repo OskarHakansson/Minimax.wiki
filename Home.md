@@ -2,11 +2,12 @@ We believe that a new type of augmented reality experiences can be unlocked by c
 The resulting product will be for the consumer market and everyone aged between 8-70 years. We will realize the open-source development by applying collaboration, rapid prototyping and field testing.
 
 **Motivation**
+
 Traditionally, the tech industry has been operating in closed silos. At the same time, being an extremely demanding industry, large resources are required for research, development and testing of new ideas. We believe this entire process can be optimized through a collaborative way of working.
 Low price of electronic components, open source software tools and rapid prototyping are readily available but currently confined to specific niche groups which fail to result in mass adoption of alternative tech offerings. We are here to leverage the power of design and strategy to bridge this gap.
 We call this open tech - acting as a democratization tool bringing innovation directly to consumers. The result is an open process that empowers users to create planet and human friendly tech.
 
-Goals
+## Goals
 We aim to refine and test a workflow of tech innovation which will bridge the gap of design, tinkering and prototyping - leveraging the power of the collective to foster ideas through knowledge sharing combined with at hand production capacity.
 The targeted output will consist of a developed device with a physical prototype, positioned within a wider family of outlined products and a strategic brand concept.
 
